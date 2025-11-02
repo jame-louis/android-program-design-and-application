@@ -23,31 +23,23 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
         // todo: register context menu
-        /*
         TextView t = findViewById(R.id.msg);
         registerForContextMenu(t);
-         */
     }
 
     /* option menu */
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
         // todo: create options menu
-        /*
         MenuInflater inflater = getMenuInflater();
         inflater.inflate(R.menu.option_menu, menu);
         return true;
-         */
-        return super.onCreateOptionsMenu(menu);
     }
 
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
         // todo: add click event for options menu items
-        /*
         return onMenuItemSelected(item);
-         */
-        return super.onOptionsItemSelected(item);
     }
 
 
@@ -56,37 +48,29 @@ public class MainActivity extends AppCompatActivity {
     public void onCreateContextMenu(ContextMenu menu, View v, ContextMenu.ContextMenuInfo menuInfo) {
         super.onCreateContextMenu(menu, v, menuInfo);
         // todo: create context menu
-        /*
         MenuInflater inflater = getMenuInflater();
         inflater.inflate(R.menu.main_menu, menu);
-         */
     }
 
     @Override
     public boolean onContextItemSelected(@NonNull MenuItem item) {
-        return super.onContextItemSelected(item);
         // todo: add click event for context menu items
-        /*
         return onMenuItemSelected(item);
-         */
     }
 
 
     /* popup menu */
     public void onClickPoppuMenu(View v) {
         // todo: create popup menu and add click event for popup menu items
-        /*
         PopupMenu popup = new PopupMenu(this, v);
         popup.getMenuInflater().inflate(R.menu.main_menu, popup.getMenu());
         popup.setOnMenuItemClickListener(this::onMenuItemSelected);
         popup.show();
-         */
     }
 
     /* help function */
     private boolean onMenuItemSelected(@NonNull MenuItem item) {
         // todo: set text by current menu item's title.
-        /*
         String value = "Hello, world";
         switch (item.getItemId()) {
             case R.id.new_chat:
@@ -100,7 +84,6 @@ public class MainActivity extends AppCompatActivity {
         }
         TextView t = findViewById(R.id.msg);
         t.setText(value);
-         */
         return true;
     }
 
