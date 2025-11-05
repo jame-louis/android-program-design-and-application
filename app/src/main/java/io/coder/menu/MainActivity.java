@@ -22,6 +22,21 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+
+        // todo: setup action bar
+        /*
+        ActionBar actionBar = getSupportActionBar();
+
+        if(actionBar!= null) {
+            actionBar.setTitle("Wechat");
+            actionBar.setSubtitle("clone wechat project");
+            actionBar.setIcon(R.mipmap.ic_launcher_round);
+
+            actionBar.setDisplayShowTitleEnabled(true);
+            actionBar.setDisplayShowHomeEnabled(true);
+        }
+         */
+
         // todo: register context menu
         TextView t = findViewById(R.id.msg);
         registerForContextMenu(t);
