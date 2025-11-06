@@ -1,6 +1,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
+    <!-- step 2 - 去掉actionbar -->
     <style name="Theme.Menu" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+    <!--
+    <style name="Theme.Menu" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    -->
         <!-- Primary brand color. -->
         <item name="colorPrimary">@color/purple_500</item>
         <item name="colorPrimaryVariant">@color/purple_700</item>
